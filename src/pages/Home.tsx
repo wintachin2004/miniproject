@@ -1,0 +1,41 @@
+import { Box, Container, Heading, Text, Card, Flex} from '@radix-ui/themes';
+
+function Home() {
+    return(
+        <Container size="3" py="6">
+            <Box>
+                <Heading>
+                    ยินดีต้อนรับ
+                </Heading>
+                <Text size="5" mb="6" color="gray">
+                    เว็บไซต์แนะนำตัวและประวัติส่วนตัว
+                </Text>
+                <Flex direction="column" gap="4">
+                    <Card>
+                        <Heading size="5" mb="2">
+                            เกี่ยวกับเว็บไซต์
+
+                        </Heading>
+                        <Text>
+                            เว็บไซต์นี้สร้างขึ้นเพื่อแนะนำข้อมูลส่วนตัว ประวัติการศึกษา
+                            และความสามารถต่างๆ โดยใช้เทคโนโลยี React, Router และ Radix UI
+                        </Text>
+                    </Card>
+
+                    <Card>
+                        <Heading size="5" mb="2">
+                            เทคโนโลยี
+                        </Heading>
+                        <Text>
+                            React 19 + tyScript<br />
+                            React Router สำหรับการจัดการหน้า<br />
+                            Vite สำหรับ Build Tool
+                        </Text>
+                    </Card>
+
+                </Flex>
+            </Box>
+        </Container>
+    );
+}
+export default Home;
