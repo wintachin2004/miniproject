@@ -9,6 +9,7 @@ function Profile() {
                     <Flex align="center" gap="4">
                         <Avatar
                           size="8"
+                          src='/public/Me.jpg'
                           radius="full"
                           fallback="SP"
                           color="blue"

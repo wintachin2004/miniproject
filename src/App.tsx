@@ -1,4 +1,5 @@
 import './App.css'
+import './theme.css'
 import{ Routes, Route } from 'react-router-dom'
 import { Box } from '@radix-ui/themes'
 import Navigation from './component/Navigation'
